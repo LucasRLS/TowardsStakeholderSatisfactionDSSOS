@@ -1,0 +1,242 @@
+{
+  "Stakeholder": "SBCDA",
+  "Cenarios": [
+    "Cenario_1",
+    "Cenario_2",
+    "Cenario_3",
+    "Cenario_4"
+  ],
+  "Itens": [
+    {
+      "Interesse": "Tempo máximo revisita",
+      "PorCenario": {
+        "Cenario_1": {
+          "Metrica": "por_cenario/RevisitaMaxSemRevisita_d",
+          "ValorMetrica": 6.4814814808778465,
+          "S_max": 2.0,
+          "S_min": 0.0,
+          "x_Smax": 0.0,
+          "x_Smin": 8.0,
+          "Prioridade": 0.388,
+          "SatisfacaoLocal": 0.3796296297805384
+        },
+        "Cenario_2": {
+          "Metrica": "por_cenario/RevisitaMaxSemRevisita_d",
+          "ValorMetrica": 6.4814814808778465,
+          "S_max": 2.0,
+          "S_min": 0.0,
+          "x_Smax": 0.0,
+          "x_Smin": 8.0,
+          "Prioridade": 0.388,
+          "SatisfacaoLocal": 0.3796296297805384
+        },
+        "Cenario_3": {
+          "Metrica": "por_cenario/RevisitaMaxSemRevisita_d",
+          "ValorMetrica": 1.9675925924093463,
+          "S_max": 2.0,
+          "S_min": 0.0,
+          "x_Smax": 0.0,
+          "x_Smin": 8.0,
+          "Prioridade": 0.388,
+          "SatisfacaoLocal": 1.5081018518976634
+        },
+        "Cenario_4": {
+          "Metrica": "por_cenario/RevisitaMaxSemRevisita_d",
+          "ValorMetrica": 2.164351851650281,
+          "S_max": 2.0,
+          "S_min": 0.0,
+          "x_Smax": 0.0,
+          "x_Smin": 8.0,
+          "Prioridade": 0.388,
+          "SatisfacaoLocal": 1.4589120370874298
+        }
+      }
+    },
+    {
+      "Interesse": "Cobertura percentual",
+      "PorCenario": {
+        "Cenario_1": {
+          "Metrica": "por_cenario/CoberturaUsuarios_pct",
+          "ValorMetrica": 100.0,
+          "S_max": 1.0,
+          "S_min": -1.0,
+          "x_Smax": 1.4,
+          "x_Smin": 0.6,
+          "Prioridade": 0.271,
+          "SatisfacaoLocal": 1.0
+        },
+        "Cenario_2": {
+          "Metrica": "por_cenario/CoberturaUsuarios_pct",
+          "ValorMetrica": 100.0,
+          "S_max": 1.0,
+          "S_min": -1.0,
+          "x_Smax": 1.4,
+          "x_Smin": 0.6,
+          "Prioridade": 0.271,
+          "SatisfacaoLocal": 1.0
+        },
+        "Cenario_3": {
+          "Metrica": "por_cenario/CoberturaUsuarios_pct",
+          "ValorMetrica": 100.0,
+          "S_max": 1.0,
+          "S_min": -1.0,
+          "x_Smax": 1.4,
+          "x_Smin": 0.6,
+          "Prioridade": 0.271,
+          "SatisfacaoLocal": 1.0
+        },
+        "Cenario_4": {
+          "Metrica": "por_cenario/CoberturaUsuarios_pct",
+          "ValorMetrica": 100.0,
+          "S_max": 1.0,
+          "S_min": -1.0,
+          "x_Smax": 1.4,
+          "x_Smin": 0.6,
+          "Prioridade": 0.271,
+          "SatisfacaoLocal": 1.0
+        }
+      }
+    },
+    {
+      "Interesse": "Confiabilidade",
+      "PorCenario": {
+        "Cenario_1": {
+          "Metrica": "por_cenario/Confiabilidade_pct",
+          "ValorMetrica": 5.084745762812992,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 100.0,
+          "x_Smin": 0.0,
+          "Prioridade": 0.177,
+          "SatisfacaoLocal": 0.05084745762812992
+        },
+        "Cenario_2": {
+          "Metrica": "por_cenario/Confiabilidade_pct",
+          "ValorMetrica": 1.9264448336252182,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 100.0,
+          "x_Smin": 0.0,
+          "Prioridade": 0.177,
+          "SatisfacaoLocal": 0.019264448336252182
+        },
+        "Cenario_3": {
+          "Metrica": "por_cenario/Confiabilidade_pct",
+          "ValorMetrica": 72.22222222222221,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 100.0,
+          "x_Smin": 0.0,
+          "Prioridade": 0.177,
+          "SatisfacaoLocal": 0.7222222222222221
+        },
+        "Cenario_4": {
+          "Metrica": "por_cenario/Confiabilidade_pct",
+          "ValorMetrica": 69.44444444444444,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 100.0,
+          "x_Smin": 0.0,
+          "Prioridade": 0.177,
+          "SatisfacaoLocal": 0.6944444444444444
+        }
+      }
+    },
+    {
+      "Interesse": "Volume retransmitido",
+      "PorCenario": {
+        "Cenario_1": {
+          "Metrica": "por_cenario/VolumeTotal_B",
+          "ValorMetrica": 20480,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 50000.0,
+          "x_Smin": 0.0,
+          "Prioridade": 0.106,
+          "SatisfacaoLocal": 0.4096
+        },
+        "Cenario_2": {
+          "Metrica": "por_cenario/VolumeTotal_B",
+          "ValorMetrica": 11840,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 50000.0,
+          "x_Smin": 0.0,
+          "Prioridade": 0.106,
+          "SatisfacaoLocal": 0.2368
+        },
+        "Cenario_3": {
+          "Metrica": "por_cenario/VolumeTotal_B",
+          "ValorMetrica": 45568,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 50000.0,
+          "x_Smin": 0.0,
+          "Prioridade": 0.106,
+          "SatisfacaoLocal": 0.91136
+        },
+        "Cenario_4": {
+          "Metrica": "por_cenario/VolumeTotal_B",
+          "ValorMetrica": 33152,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 50000.0,
+          "x_Smin": 0.0,
+          "Prioridade": 0.106,
+          "SatisfacaoLocal": 0.66304
+        }
+      }
+    },
+    {
+      "Interesse": "Tempo médio revisita",
+      "PorCenario": {
+        "Cenario_1": {
+          "Metrica": "por_cenario/RevisitaMedia_d",
+          "ValorMetrica": 0.7307713801758187,
+          "S_max": 2.0,
+          "S_min": 0.0,
+          "x_Smax": 0.05,
+          "x_Smin": 0.75,
+          "Prioridade": 0.059,
+          "SatisfacaoLocal": 0.05493891378337534
+        },
+        "Cenario_2": {
+          "Metrica": "por_cenario/RevisitaMedia_d",
+          "ValorMetrica": 0.9122179022829239,
+          "S_max": 2.0,
+          "S_min": 0.0,
+          "x_Smax": 0.05,
+          "x_Smin": 0.75,
+          "Prioridade": 0.059,
+          "SatisfacaoLocal": 0.0
+        },
+        "Cenario_3": {
+          "Metrica": "por_cenario/RevisitaMedia_d",
+          "ValorMetrica": 0.3994589355544797,
+          "S_max": 2.0,
+          "S_min": 0.0,
+          "x_Smax": 0.05,
+          "x_Smin": 0.75,
+          "Prioridade": 0.059,
+          "SatisfacaoLocal": 1.0015458984157721
+        },
+        "Cenario_4": {
+          "Metrica": "por_cenario/RevisitaMedia_d",
+          "ValorMetrica": 0.4886845226144559,
+          "S_max": 2.0,
+          "S_min": 0.0,
+          "x_Smax": 0.05,
+          "x_Smin": 0.75,
+          "Prioridade": 0.059,
+          "SatisfacaoLocal": 0.746615649672983
+        }
+      }
+    }
+  ],
+  "SatisfacaoGlobalPonderada": {
+    "Cenario_1": 0.47348181045778914,
+    "Cenario_2": 0.44636054316719825,
+    "Cenario_3": 1.1385336861899673,
+    "Cenario_4": 1.0732338665207743
+  }
+}

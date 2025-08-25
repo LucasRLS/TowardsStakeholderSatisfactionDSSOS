@@ -1,0 +1,4422 @@
+[
+  {
+    "id": "Cenario 1",
+    "classifier": "Cenario",
+    "nome": "Cenario 1",
+    "componentes": [
+      {
+        "id": "CBERS",
+        "nome": "CBERS",
+        "classifier": "CS",
+        "slots": [
+          {
+            "id": "Segmento Espacial CBERS",
+            "nome": "Segmento Espacial CBERS",
+            "classifier": "Segmento Espacial",
+            "slots": [
+              {
+                "CBERS4A": {
+                  "Name": "CBERS4A",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "7002.440000000001"
+                    ],
+                    "PO_Excentricidade": [
+                      "2.570000000013018E-4"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7971"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "163.4798"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "132.9584000000984"
+                    ],
+                    "PO_AnomaliaVerdadeira": [
+                      "293.7321999999016"
+                    ],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "SBCDA",
+        "nome": "SBCDA",
+        "classifier": "CS",
+        "slots": [
+          {
+            "id": "Segmento Espacial SCD",
+            "nome": "Segmento Espacial SCD",
+            "classifier": "Segmento Espacial",
+            "slots": [
+              {
+                "SCD1": {
+                  "Name": "SCD1",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "7117.545000000034"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.004238999999997862"
+                    ],
+                    "PO_Inclinacao": [
+                      "24.96940000000003"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "73.9956"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "110.0678000000363"
+                    ],
+                    "PO_AnomaliaVerdadeira": [
+                      "164.8700999999638"
+                    ],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "SCD2": {
+                  "Name": "SCD2",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "7119.383000000023"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.001703999999998321"
+                    ],
+                    "PO_Inclinacao": [
+                      "24.99580000000001"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "297.1675"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "99.2037999999713"
+                    ],
+                    "PO_AnomaliaVerdadeira": [
+                      "162.8549000000285"
+                    ],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "Segmento Solo SCD",
+            "nome": "Segmento Solo SCD",
+            "classifier": "Segmento Solo",
+            "slots": [
+              {
+                "ETA": {
+                  "Name": "ETA",
+                  "Classifier": "_2024x_1_6530219_1748485655312_930291_4004",
+                  "Slots": {
+                    "Receptor": [
+                      "_2024x_1_6530219_1753748919005_998582_4395"
+                    ],
+                    "Altitude": [],
+                    "Elevacao Mínima": [
+                      "5.0"
+                    ],
+                    "Latitude": [
+                      "-2.53"
+                    ],
+                    "Longitude": [
+                      "-44.4"
+                    ],
+                    "Frequência Envio": [
+                      "401.635"
+                    ],
+                    "Frequência Recepcao": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "ETC": {
+                  "Name": "ETC",
+                  "Classifier": "_2024x_1_6530219_1748485655312_930291_4004",
+                  "Slots": {
+                    "Receptor": [
+                      "_2024x_1_6530219_1753748919005_998582_4395"
+                    ],
+                    "Altitude": [],
+                    "Elevacao Mínima": [
+                      "5.0"
+                    ],
+                    "Latitude": [
+                      "-15.55"
+                    ],
+                    "Longitude": [
+                      "-56.067"
+                    ],
+                    "Frequência Envio": [
+                      "401.635"
+                    ],
+                    "Frequência Recepcao": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "Segmento Usuario SCD",
+            "nome": "Segmento Usuario SCD",
+            "classifier": "Segmento Usuario",
+            "slots": [
+              {
+                "AC": {
+                  "Name": "AC",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.153"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-9.9666"
+                    ],
+                    "Longitude": [
+                      "-67.8"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "AL": {
+                  "Name": "AL",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.007"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-9.62"
+                    ],
+                    "Longitude": [
+                      "-35.73"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "AM": {
+                  "Name": "AM",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.092"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-3.1"
+                    ],
+                    "Longitude": [
+                      "-60.0"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "AP": {
+                  "Name": "AP",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.012"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "0.033"
+                    ],
+                    "Longitude": [
+                      "-51.05"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "BA": {
+                  "Name": "BA",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.008"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-12.97"
+                    ],
+                    "Longitude": [
+                      "-38.48"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "CE": {
+                  "Name": "CE",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.021"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-3.75"
+                    ],
+                    "Longitude": [
+                      "-38.58"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "ES": {
+                  "Name": "ES",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.012"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-20.324"
+                    ],
+                    "Longitude": [
+                      "-40.366"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "GO": {
+                  "Name": "GO",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.749"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-16.72"
+                    ],
+                    "Longitude": [
+                      "-49.3"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MA": {
+                  "Name": "MA",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.004"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-2.516"
+                    ],
+                    "Longitude": [
+                      "-44.266"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MG": {
+                  "Name": "MG",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.852"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-19.915"
+                    ],
+                    "Longitude": [
+                      "-43.915"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MS": {
+                  "Name": "MS",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.592"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-20.45"
+                    ],
+                    "Longitude": [
+                      "-54.6166"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MT": {
+                  "Name": "MT",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.165"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-15.5696"
+                    ],
+                    "Longitude": [
+                      "-56.085"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PA": {
+                  "Name": "PA",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.01"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-1.45"
+                    ],
+                    "Longitude": [
+                      "-48.48"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PB": {
+                  "Name": "PB",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.04"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-7.1011"
+                    ],
+                    "Longitude": [
+                      "-34.8761"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PE": {
+                  "Name": "PE",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.004"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-8.0756"
+                    ],
+                    "Longitude": [
+                      "-34.9156"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PI": {
+                  "Name": "PI",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.072"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-5.095"
+                    ],
+                    "Longitude": [
+                      "-42.78"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PR": {
+                  "Name": "PR",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.935"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-25.42"
+                    ],
+                    "Longitude": [
+                      "-49.32"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RJ": {
+                  "Name": "RJ",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.002"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-22.925"
+                    ],
+                    "Longitude": [
+                      "-43.225"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RN": {
+                  "Name": "RN",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.03"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-5.78"
+                    ],
+                    "Longitude": [
+                      "-35.24"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RO": {
+                  "Name": "RO",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.085"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-8.75"
+                    ],
+                    "Longitude": [
+                      "-63.9"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RR": {
+                  "Name": "RR",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.09"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "2.8161"
+                    ],
+                    "Longitude": [
+                      "-60.666"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RS": {
+                  "Name": "RS",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.01"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-30.05"
+                    ],
+                    "Longitude": [
+                      "-51.2"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "SC": {
+                  "Name": "SC",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.003"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-27.58"
+                    ],
+                    "Longitude": [
+                      "-48.52"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "SE": {
+                  "Name": "SE",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.002"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-10.9"
+                    ],
+                    "Longitude": [
+                      "-37.12"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "SP": {
+                  "Name": "SP",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.772"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-23.5587"
+                    ],
+                    "Longitude": [
+                      "-46.625"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "TO": {
+                  "Name": "TO",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.23"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-10.2377"
+                    ],
+                    "Longitude": [
+                      "-48.2878"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Cenario 2",
+    "classifier": "Cenario",
+    "nome": "Cenario 2",
+    "componentes": [
+      {
+        "id": "CBERS",
+        "nome": "CBERS",
+        "classifier": "CS",
+        "slots": [
+          {
+            "id": "Segmento Espacial CBERS",
+            "nome": "Segmento Espacial CBERS",
+            "classifier": "Segmento Espacial",
+            "slots": [
+              {
+                "CBERS4A": {
+                  "Name": "CBERS4A",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "7002.440000000001"
+                    ],
+                    "PO_Excentricidade": [
+                      "2.570000000013018E-4"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7971"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "163.4798"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "132.9584000000984"
+                    ],
+                    "PO_AnomaliaVerdadeira": [
+                      "293.7321999999016"
+                    ],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "SCD em Falha",
+        "nome": "SCD em Falha",
+        "classifier": "CS",
+        "slots": [
+          {
+            "id": "Segmento Usuario SCD",
+            "nome": "Segmento Usuario SCD",
+            "classifier": "Segmento Usuario",
+            "slots": [
+              {
+                "AC": {
+                  "Name": "AC",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.153"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-9.9666"
+                    ],
+                    "Longitude": [
+                      "-67.8"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "AL": {
+                  "Name": "AL",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.007"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-9.62"
+                    ],
+                    "Longitude": [
+                      "-35.73"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "AM": {
+                  "Name": "AM",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.092"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-3.1"
+                    ],
+                    "Longitude": [
+                      "-60.0"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "AP": {
+                  "Name": "AP",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.012"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "0.033"
+                    ],
+                    "Longitude": [
+                      "-51.05"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "BA": {
+                  "Name": "BA",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.008"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-12.97"
+                    ],
+                    "Longitude": [
+                      "-38.48"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "CE": {
+                  "Name": "CE",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.021"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-3.75"
+                    ],
+                    "Longitude": [
+                      "-38.58"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "ES": {
+                  "Name": "ES",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.012"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-20.324"
+                    ],
+                    "Longitude": [
+                      "-40.366"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "GO": {
+                  "Name": "GO",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.749"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-16.72"
+                    ],
+                    "Longitude": [
+                      "-49.3"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MA": {
+                  "Name": "MA",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.004"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-2.516"
+                    ],
+                    "Longitude": [
+                      "-44.266"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MG": {
+                  "Name": "MG",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.852"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-19.915"
+                    ],
+                    "Longitude": [
+                      "-43.915"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MS": {
+                  "Name": "MS",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.592"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-20.45"
+                    ],
+                    "Longitude": [
+                      "-54.6166"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MT": {
+                  "Name": "MT",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.165"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-15.5696"
+                    ],
+                    "Longitude": [
+                      "-56.085"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PA": {
+                  "Name": "PA",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.01"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-1.45"
+                    ],
+                    "Longitude": [
+                      "-48.48"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PB": {
+                  "Name": "PB",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.04"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-7.1011"
+                    ],
+                    "Longitude": [
+                      "-34.8761"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PE": {
+                  "Name": "PE",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.004"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-8.0756"
+                    ],
+                    "Longitude": [
+                      "-34.9156"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PI": {
+                  "Name": "PI",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.072"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-5.095"
+                    ],
+                    "Longitude": [
+                      "-42.78"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PR": {
+                  "Name": "PR",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.935"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-25.42"
+                    ],
+                    "Longitude": [
+                      "-49.32"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RJ": {
+                  "Name": "RJ",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.002"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-22.925"
+                    ],
+                    "Longitude": [
+                      "-43.225"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RN": {
+                  "Name": "RN",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.03"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-5.78"
+                    ],
+                    "Longitude": [
+                      "-35.24"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RO": {
+                  "Name": "RO",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.085"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-8.75"
+                    ],
+                    "Longitude": [
+                      "-63.9"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RR": {
+                  "Name": "RR",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.09"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "2.8161"
+                    ],
+                    "Longitude": [
+                      "-60.666"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RS": {
+                  "Name": "RS",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.01"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-30.05"
+                    ],
+                    "Longitude": [
+                      "-51.2"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "SC": {
+                  "Name": "SC",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.003"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-27.58"
+                    ],
+                    "Longitude": [
+                      "-48.52"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "SE": {
+                  "Name": "SE",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.002"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-10.9"
+                    ],
+                    "Longitude": [
+                      "-37.12"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "SP": {
+                  "Name": "SP",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.772"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-23.5587"
+                    ],
+                    "Longitude": [
+                      "-46.625"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "TO": {
+                  "Name": "TO",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.23"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-10.2377"
+                    ],
+                    "Longitude": [
+                      "-48.2878"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "Segmento Espacial SCD em falha",
+            "nome": "Segmento Espacial SCD em falha",
+            "classifier": "Segmento Espacial",
+            "slots": [
+              {
+                "SCD2": {
+                  "Name": "SCD2",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "7119.383000000023"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.001703999999998321"
+                    ],
+                    "PO_Inclinacao": [
+                      "24.99580000000001"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "297.1675"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "99.2037999999713"
+                    ],
+                    "PO_AnomaliaVerdadeira": [
+                      "162.8549000000285"
+                    ],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "Segmento Solo SCD",
+            "nome": "Segmento Solo SCD",
+            "classifier": "Segmento Solo",
+            "slots": [
+              {
+                "ETA": {
+                  "Name": "ETA",
+                  "Classifier": "_2024x_1_6530219_1748485655312_930291_4004",
+                  "Slots": {
+                    "Receptor": [
+                      "_2024x_1_6530219_1753748919005_998582_4395"
+                    ],
+                    "Altitude": [],
+                    "Elevacao Mínima": [
+                      "5.0"
+                    ],
+                    "Latitude": [
+                      "-2.53"
+                    ],
+                    "Longitude": [
+                      "-44.4"
+                    ],
+                    "Frequência Envio": [
+                      "401.635"
+                    ],
+                    "Frequência Recepcao": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "ETC": {
+                  "Name": "ETC",
+                  "Classifier": "_2024x_1_6530219_1748485655312_930291_4004",
+                  "Slots": {
+                    "Receptor": [
+                      "_2024x_1_6530219_1753748919005_998582_4395"
+                    ],
+                    "Altitude": [],
+                    "Elevacao Mínima": [
+                      "5.0"
+                    ],
+                    "Latitude": [
+                      "-15.55"
+                    ],
+                    "Longitude": [
+                      "-56.067"
+                    ],
+                    "Frequência Envio": [
+                      "401.635"
+                    ],
+                    "Frequência Recepcao": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Cenario 3",
+    "classifier": "Cenario",
+    "nome": "Cenario 3",
+    "componentes": [
+      {
+        "id": "CBERS",
+        "nome": "CBERS",
+        "classifier": "CS",
+        "slots": [
+          {
+            "id": "Segmento Espacial CBERS",
+            "nome": "Segmento Espacial CBERS",
+            "classifier": "Segmento Espacial",
+            "slots": [
+              {
+                "CBERS4A": {
+                  "Name": "CBERS4A",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "7002.440000000001"
+                    ],
+                    "PO_Excentricidade": [
+                      "2.570000000013018E-4"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7971"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "163.4798"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "132.9584000000984"
+                    ],
+                    "PO_AnomaliaVerdadeira": [
+                      "293.7321999999016"
+                    ],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "SBCDA",
+        "nome": "SBCDA",
+        "classifier": "CS",
+        "slots": [
+          {
+            "id": "Segmento Espacial SCD",
+            "nome": "Segmento Espacial SCD",
+            "classifier": "Segmento Espacial",
+            "slots": [
+              {
+                "SCD1": {
+                  "Name": "SCD1",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "7117.545000000034"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.004238999999997862"
+                    ],
+                    "PO_Inclinacao": [
+                      "24.96940000000003"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "73.9956"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "110.0678000000363"
+                    ],
+                    "PO_AnomaliaVerdadeira": [
+                      "164.8700999999638"
+                    ],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "SCD2": {
+                  "Name": "SCD2",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "7119.383000000023"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.001703999999998321"
+                    ],
+                    "PO_Inclinacao": [
+                      "24.99580000000001"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "297.1675"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "99.2037999999713"
+                    ],
+                    "PO_AnomaliaVerdadeira": [
+                      "162.8549000000285"
+                    ],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "Segmento Solo SCD",
+            "nome": "Segmento Solo SCD",
+            "classifier": "Segmento Solo",
+            "slots": [
+              {
+                "ETA": {
+                  "Name": "ETA",
+                  "Classifier": "_2024x_1_6530219_1748485655312_930291_4004",
+                  "Slots": {
+                    "Receptor": [
+                      "_2024x_1_6530219_1753748919005_998582_4395"
+                    ],
+                    "Altitude": [],
+                    "Elevacao Mínima": [
+                      "5.0"
+                    ],
+                    "Latitude": [
+                      "-2.53"
+                    ],
+                    "Longitude": [
+                      "-44.4"
+                    ],
+                    "Frequência Envio": [
+                      "401.635"
+                    ],
+                    "Frequência Recepcao": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "ETC": {
+                  "Name": "ETC",
+                  "Classifier": "_2024x_1_6530219_1748485655312_930291_4004",
+                  "Slots": {
+                    "Receptor": [
+                      "_2024x_1_6530219_1753748919005_998582_4395"
+                    ],
+                    "Altitude": [],
+                    "Elevacao Mínima": [
+                      "5.0"
+                    ],
+                    "Latitude": [
+                      "-15.55"
+                    ],
+                    "Longitude": [
+                      "-56.067"
+                    ],
+                    "Frequência Envio": [
+                      "401.635"
+                    ],
+                    "Frequência Recepcao": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "Segmento Usuario SCD",
+            "nome": "Segmento Usuario SCD",
+            "classifier": "Segmento Usuario",
+            "slots": [
+              {
+                "AC": {
+                  "Name": "AC",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.153"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-9.9666"
+                    ],
+                    "Longitude": [
+                      "-67.8"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "AL": {
+                  "Name": "AL",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.007"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-9.62"
+                    ],
+                    "Longitude": [
+                      "-35.73"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "AM": {
+                  "Name": "AM",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.092"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-3.1"
+                    ],
+                    "Longitude": [
+                      "-60.0"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "AP": {
+                  "Name": "AP",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.012"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "0.033"
+                    ],
+                    "Longitude": [
+                      "-51.05"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "BA": {
+                  "Name": "BA",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.008"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-12.97"
+                    ],
+                    "Longitude": [
+                      "-38.48"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "CE": {
+                  "Name": "CE",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.021"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-3.75"
+                    ],
+                    "Longitude": [
+                      "-38.58"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "ES": {
+                  "Name": "ES",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.012"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-20.324"
+                    ],
+                    "Longitude": [
+                      "-40.366"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "GO": {
+                  "Name": "GO",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.749"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-16.72"
+                    ],
+                    "Longitude": [
+                      "-49.3"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MA": {
+                  "Name": "MA",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.004"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-2.516"
+                    ],
+                    "Longitude": [
+                      "-44.266"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MG": {
+                  "Name": "MG",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.852"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-19.915"
+                    ],
+                    "Longitude": [
+                      "-43.915"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MS": {
+                  "Name": "MS",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.592"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-20.45"
+                    ],
+                    "Longitude": [
+                      "-54.6166"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MT": {
+                  "Name": "MT",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.165"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-15.5696"
+                    ],
+                    "Longitude": [
+                      "-56.085"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PA": {
+                  "Name": "PA",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.01"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-1.45"
+                    ],
+                    "Longitude": [
+                      "-48.48"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PB": {
+                  "Name": "PB",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.04"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-7.1011"
+                    ],
+                    "Longitude": [
+                      "-34.8761"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PE": {
+                  "Name": "PE",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.004"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-8.0756"
+                    ],
+                    "Longitude": [
+                      "-34.9156"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PI": {
+                  "Name": "PI",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.072"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-5.095"
+                    ],
+                    "Longitude": [
+                      "-42.78"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PR": {
+                  "Name": "PR",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.935"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-25.42"
+                    ],
+                    "Longitude": [
+                      "-49.32"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RJ": {
+                  "Name": "RJ",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.002"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-22.925"
+                    ],
+                    "Longitude": [
+                      "-43.225"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RN": {
+                  "Name": "RN",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.03"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-5.78"
+                    ],
+                    "Longitude": [
+                      "-35.24"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RO": {
+                  "Name": "RO",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.085"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-8.75"
+                    ],
+                    "Longitude": [
+                      "-63.9"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RR": {
+                  "Name": "RR",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.09"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "2.8161"
+                    ],
+                    "Longitude": [
+                      "-60.666"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RS": {
+                  "Name": "RS",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.01"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-30.05"
+                    ],
+                    "Longitude": [
+                      "-51.2"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "SC": {
+                  "Name": "SC",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.003"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-27.58"
+                    ],
+                    "Longitude": [
+                      "-48.52"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "SE": {
+                  "Name": "SE",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.002"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-10.9"
+                    ],
+                    "Longitude": [
+                      "-37.12"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "SP": {
+                  "Name": "SP",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.772"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-23.5587"
+                    ],
+                    "Longitude": [
+                      "-46.625"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "TO": {
+                  "Name": "TO",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.23"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-10.2377"
+                    ],
+                    "Longitude": [
+                      "-48.2878"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "CS EMMN",
+        "nome": "CS EMMN",
+        "classifier": "CS",
+        "slots": [
+          {
+            "id": "Segmento Solo EMMN",
+            "nome": "Segmento Solo EMMN",
+            "classifier": "Segmento Solo",
+            "slots": [
+              {
+                "EMMN": {
+                  "Name": "EMMN",
+                  "Classifier": "_2024x_1_6530219_1748485655312_930291_4004",
+                  "Slots": {
+                    "Receptor": [
+                      "_2024x_1_6530219_1753748919005_998582_4395"
+                    ],
+                    "Altitude": [
+                      "0.051"
+                    ],
+                    "Elevacao Mínima": [
+                      "5.0"
+                    ],
+                    "Latitude": [
+                      "-5.835"
+                    ],
+                    "Longitude": [
+                      "-35.209"
+                    ],
+                    "Frequência Envio": [
+                      "401.635"
+                    ],
+                    "Frequência Recepcao": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "CONASAT",
+        "nome": "CONASAT",
+        "classifier": "CS",
+        "slots": [
+          {
+            "id": "Segmento Espacial CONASAT",
+            "nome": "Segmento Espacial CONASAT",
+            "classifier": "Segmento Espacial",
+            "slots": [
+              {
+                "CONASAT1": {
+                  "Name": "CONASAT1",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "6921.0"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.002000000000000052"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "360.0"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "152.0"
+                    ],
+                    "PO_AnomaliaVerdadeira": [],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "CONASAT2": {
+                  "Name": "CONASAT2",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "6921.0"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.002000000000001285"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "300.0"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "152.0"
+                    ],
+                    "PO_AnomaliaVerdadeira": [],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "CONASAT3": {
+                  "Name": "CONASAT3",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "6921.0"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.002000000000001657"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "240.0"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "152.0"
+                    ],
+                    "PO_AnomaliaVerdadeira": [],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "CONASAT4": {
+                  "Name": "CONASAT4",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "6921.0"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.001999999999999929"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "180.0"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "152.0"
+                    ],
+                    "PO_AnomaliaVerdadeira": [],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "CONASAT5": {
+                  "Name": "CONASAT5",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "6921.0"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.002000000000000792"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "120.0"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "152.0"
+                    ],
+                    "PO_AnomaliaVerdadeira": [],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "CONASAT6": {
+                  "Name": "CONASAT6",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "6921.0"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.002000000000000175"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "360.0"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "152.0"
+                    ],
+                    "PO_AnomaliaVerdadeira": [],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Cenario 4",
+    "classifier": "Cenario",
+    "nome": "Cenario 4",
+    "componentes": [
+      {
+        "id": "CBERS",
+        "nome": "CBERS",
+        "classifier": "CS",
+        "slots": [
+          {
+            "id": "Segmento Espacial CBERS",
+            "nome": "Segmento Espacial CBERS",
+            "classifier": "Segmento Espacial",
+            "slots": [
+              {
+                "CBERS4A": {
+                  "Name": "CBERS4A",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "7002.440000000001"
+                    ],
+                    "PO_Excentricidade": [
+                      "2.570000000013018E-4"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7971"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "163.4798"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "132.9584000000984"
+                    ],
+                    "PO_AnomaliaVerdadeira": [
+                      "293.7321999999016"
+                    ],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "SBCDA com falha",
+        "nome": "SBCDA com falha",
+        "classifier": "CS",
+        "slots": [
+          {
+            "id": "Segmento Espacial SCD com falha",
+            "nome": "Segmento Espacial SCD com falha",
+            "classifier": "Segmento Espacial",
+            "slots": [
+              {
+                "SCD2": {
+                  "Name": "SCD2",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "7119.383000000023"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.001703999999998321"
+                    ],
+                    "PO_Inclinacao": [
+                      "24.99580000000001"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "297.1675"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "99.2037999999713"
+                    ],
+                    "PO_AnomaliaVerdadeira": [
+                      "162.8549000000285"
+                    ],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "Segmento Solo SCD",
+            "nome": "Segmento Solo SCD",
+            "classifier": "Segmento Solo",
+            "slots": [
+              {
+                "ETA": {
+                  "Name": "ETA",
+                  "Classifier": "_2024x_1_6530219_1748485655312_930291_4004",
+                  "Slots": {
+                    "Receptor": [
+                      "_2024x_1_6530219_1753748919005_998582_4395"
+                    ],
+                    "Altitude": [],
+                    "Elevacao Mínima": [
+                      "5.0"
+                    ],
+                    "Latitude": [
+                      "-2.53"
+                    ],
+                    "Longitude": [
+                      "-44.4"
+                    ],
+                    "Frequência Envio": [
+                      "401.635"
+                    ],
+                    "Frequência Recepcao": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "ETC": {
+                  "Name": "ETC",
+                  "Classifier": "_2024x_1_6530219_1748485655312_930291_4004",
+                  "Slots": {
+                    "Receptor": [
+                      "_2024x_1_6530219_1753748919005_998582_4395"
+                    ],
+                    "Altitude": [],
+                    "Elevacao Mínima": [
+                      "5.0"
+                    ],
+                    "Latitude": [
+                      "-15.55"
+                    ],
+                    "Longitude": [
+                      "-56.067"
+                    ],
+                    "Frequência Envio": [
+                      "401.635"
+                    ],
+                    "Frequência Recepcao": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "Segmento Usuario SCD",
+            "nome": "Segmento Usuario SCD",
+            "classifier": "Segmento Usuario",
+            "slots": [
+              {
+                "AC": {
+                  "Name": "AC",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.153"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-9.9666"
+                    ],
+                    "Longitude": [
+                      "-67.8"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "AL": {
+                  "Name": "AL",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.007"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-9.62"
+                    ],
+                    "Longitude": [
+                      "-35.73"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "AM": {
+                  "Name": "AM",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.092"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-3.1"
+                    ],
+                    "Longitude": [
+                      "-60.0"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "AP": {
+                  "Name": "AP",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.012"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "0.033"
+                    ],
+                    "Longitude": [
+                      "-51.05"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "BA": {
+                  "Name": "BA",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.008"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-12.97"
+                    ],
+                    "Longitude": [
+                      "-38.48"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "CE": {
+                  "Name": "CE",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.021"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-3.75"
+                    ],
+                    "Longitude": [
+                      "-38.58"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "ES": {
+                  "Name": "ES",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.012"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-20.324"
+                    ],
+                    "Longitude": [
+                      "-40.366"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "GO": {
+                  "Name": "GO",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.749"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-16.72"
+                    ],
+                    "Longitude": [
+                      "-49.3"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MA": {
+                  "Name": "MA",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.004"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-2.516"
+                    ],
+                    "Longitude": [
+                      "-44.266"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MG": {
+                  "Name": "MG",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.852"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-19.915"
+                    ],
+                    "Longitude": [
+                      "-43.915"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MS": {
+                  "Name": "MS",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.592"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-20.45"
+                    ],
+                    "Longitude": [
+                      "-54.6166"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "MT": {
+                  "Name": "MT",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.165"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-15.5696"
+                    ],
+                    "Longitude": [
+                      "-56.085"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PA": {
+                  "Name": "PA",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.01"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-1.45"
+                    ],
+                    "Longitude": [
+                      "-48.48"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PB": {
+                  "Name": "PB",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.04"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-7.1011"
+                    ],
+                    "Longitude": [
+                      "-34.8761"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PE": {
+                  "Name": "PE",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.004"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-8.0756"
+                    ],
+                    "Longitude": [
+                      "-34.9156"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PI": {
+                  "Name": "PI",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.072"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-5.095"
+                    ],
+                    "Longitude": [
+                      "-42.78"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "PR": {
+                  "Name": "PR",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.935"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-25.42"
+                    ],
+                    "Longitude": [
+                      "-49.32"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RJ": {
+                  "Name": "RJ",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.002"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-22.925"
+                    ],
+                    "Longitude": [
+                      "-43.225"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RN": {
+                  "Name": "RN",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.03"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-5.78"
+                    ],
+                    "Longitude": [
+                      "-35.24"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RO": {
+                  "Name": "RO",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.085"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-8.75"
+                    ],
+                    "Longitude": [
+                      "-63.9"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RR": {
+                  "Name": "RR",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.09"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "2.8161"
+                    ],
+                    "Longitude": [
+                      "-60.666"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "RS": {
+                  "Name": "RS",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.01"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-30.05"
+                    ],
+                    "Longitude": [
+                      "-51.2"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "SC": {
+                  "Name": "SC",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.003"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-27.58"
+                    ],
+                    "Longitude": [
+                      "-48.52"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "SE": {
+                  "Name": "SE",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.002"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-10.9"
+                    ],
+                    "Longitude": [
+                      "-37.12"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "SP": {
+                  "Name": "SP",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.772"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-23.5587"
+                    ],
+                    "Longitude": [
+                      "-46.625"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              },
+              {
+                "TO": {
+                  "Name": "TO",
+                  "Classifier": "_2024x_1_6530219_1748485657757_627425_4035",
+                  "Slots": {
+                    "Altitude": [
+                      "0.23"
+                    ],
+                    "Elevacao Visivel": [
+                      "74.0"
+                    ],
+                    "Latitude": [
+                      "-10.2377"
+                    ],
+                    "Longitude": [
+                      "-48.2878"
+                    ],
+                    "Frequência de Envio": [
+                      "401.635"
+                    ],
+                    "Volume Dado": [
+                      "32"
+                    ],
+                    "Tempo Renovacao": [
+                      "200.0"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "CS EMMN",
+        "nome": "CS EMMN",
+        "classifier": "CS",
+        "slots": [
+          {
+            "id": "Segmento Solo EMMN",
+            "nome": "Segmento Solo EMMN",
+            "classifier": "Segmento Solo",
+            "slots": [
+              {
+                "EMMN": {
+                  "Name": "EMMN",
+                  "Classifier": "_2024x_1_6530219_1748485655312_930291_4004",
+                  "Slots": {
+                    "Receptor": [
+                      "_2024x_1_6530219_1753748919005_998582_4395"
+                    ],
+                    "Altitude": [
+                      "0.051"
+                    ],
+                    "Elevacao Mínima": [
+                      "5.0"
+                    ],
+                    "Latitude": [
+                      "-5.835"
+                    ],
+                    "Longitude": [
+                      "-35.209"
+                    ],
+                    "Frequência Envio": [
+                      "401.635"
+                    ],
+                    "Frequência Recepcao": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "CONASAT",
+        "nome": "CONASAT",
+        "classifier": "CS",
+        "slots": [
+          {
+            "id": "Segmento Espacial CONASAT",
+            "nome": "Segmento Espacial CONASAT",
+            "classifier": "Segmento Espacial",
+            "slots": [
+              {
+                "CONASAT1": {
+                  "Name": "CONASAT1",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "6921.0"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.002000000000000052"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "360.0"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "152.0"
+                    ],
+                    "PO_AnomaliaVerdadeira": [],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "CONASAT2": {
+                  "Name": "CONASAT2",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "6921.0"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.002000000000001285"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "300.0"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "152.0"
+                    ],
+                    "PO_AnomaliaVerdadeira": [],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "CONASAT3": {
+                  "Name": "CONASAT3",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "6921.0"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.002000000000001657"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "240.0"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "152.0"
+                    ],
+                    "PO_AnomaliaVerdadeira": [],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "CONASAT4": {
+                  "Name": "CONASAT4",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "6921.0"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.001999999999999929"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "180.0"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "152.0"
+                    ],
+                    "PO_AnomaliaVerdadeira": [],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "CONASAT5": {
+                  "Name": "CONASAT5",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "6921.0"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.002000000000000792"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "120.0"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "152.0"
+                    ],
+                    "PO_AnomaliaVerdadeira": [],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              },
+              {
+                "CONASAT6": {
+                  "Name": "CONASAT6",
+                  "Classifier": "_2024x_1_6530219_1748484846115_587685_3572",
+                  "Slots": {
+                    "RecebimentoDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "EnvioDados": [
+                      "_2024x_1_6530219_1753762673939_715731_4482"
+                    ],
+                    "PO_SemiEixoMaior": [
+                      "6921.0"
+                    ],
+                    "PO_Excentricidade": [
+                      "0.002000000000000175"
+                    ],
+                    "PO_Inclinacao": [
+                      "97.7"
+                    ],
+                    "PO_AnguloNodoAscendente": [
+                      "360.0"
+                    ],
+                    "PO_ArgumentoPerigeu": [
+                      "152.0"
+                    ],
+                    "PO_AnomaliaVerdadeira": [],
+                    "PO_Epoca": [
+                      "30764.27009935185"
+                    ],
+                    "Frequencia Recepcao": [
+                      "401.635"
+                    ],
+                    "Frequencia Envio": [
+                      "401.635"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

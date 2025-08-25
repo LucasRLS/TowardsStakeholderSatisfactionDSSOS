@@ -1,0 +1,152 @@
+{
+  "Stakeholder": "EMMN",
+  "Cenarios": [
+    "Cenario_1",
+    "Cenario_2",
+    "Cenario_3",
+    "Cenario_4"
+  ],
+  "Itens": [
+    {
+      "Interesse": "Participacao",
+      "PorCenario": {
+        "Cenario_1": {
+          "Metrica": null,
+          "ValorMetrica": null,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": null,
+          "x_Smin": null,
+          "Prioridade": 0.476,
+          "SatisfacaoLocal": null
+        },
+        "Cenario_2": {
+          "Metrica": null,
+          "ValorMetrica": null,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": null,
+          "x_Smin": null,
+          "Prioridade": 0.476,
+          "SatisfacaoLocal": null
+        },
+        "Cenario_3": {
+          "Metrica": true,
+          "ValorMetrica": 1,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": null,
+          "x_Smin": null,
+          "Prioridade": 0.476,
+          "SatisfacaoLocal": 1.0
+        },
+        "Cenario_4": {
+          "Metrica": true,
+          "ValorMetrica": 1,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": null,
+          "x_Smin": null,
+          "Prioridade": 0.476,
+          "SatisfacaoLocal": 1.0
+        }
+      }
+    },
+    {
+      "Interesse": "Diversidade",
+      "PorCenario": {
+        "Cenario_1": {
+          "Metrica": "por_estacao/EMMN/DiversidadeSatelites",
+          "ValorMetrica": null,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 9.0,
+          "x_Smin": 3.0,
+          "Prioridade": 0.274,
+          "SatisfacaoLocal": null
+        },
+        "Cenario_2": {
+          "Metrica": "por_estacao/EMMN/DiversidadeSatelites",
+          "ValorMetrica": null,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 9.0,
+          "x_Smin": 3.0,
+          "Prioridade": 0.274,
+          "SatisfacaoLocal": null
+        },
+        "Cenario_3": {
+          "Metrica": "por_estacao/EMMN/DiversidadeSatelites",
+          "ValorMetrica": 9,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 9.0,
+          "x_Smin": 3.0,
+          "Prioridade": 0.274,
+          "SatisfacaoLocal": 1.0
+        },
+        "Cenario_4": {
+          "Metrica": "por_estacao/EMMN/DiversidadeSatelites",
+          "ValorMetrica": 8,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 9.0,
+          "x_Smin": 3.0,
+          "Prioridade": 0.274,
+          "SatisfacaoLocal": 0.8333333333333334
+        }
+      }
+    },
+    {
+      "Interesse": "Volume",
+      "PorCenario": {
+        "Cenario_1": {
+          "Metrica": "por_estacao/EMMN/VolumeTotal_B",
+          "ValorMetrica": null,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 5000.0,
+          "x_Smin": 20000.0,
+          "Prioridade": 0.25,
+          "SatisfacaoLocal": null
+        },
+        "Cenario_2": {
+          "Metrica": "por_estacao/EMMN/VolumeTotal_B",
+          "ValorMetrica": null,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 5000.0,
+          "x_Smin": 20000.0,
+          "Prioridade": 0.25,
+          "SatisfacaoLocal": null
+        },
+        "Cenario_3": {
+          "Metrica": "por_estacao/EMMN/VolumeTotal_B",
+          "ValorMetrica": 12896,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 5000.0,
+          "x_Smin": 20000.0,
+          "Prioridade": 0.25,
+          "SatisfacaoLocal": 0.4736
+        },
+        "Cenario_4": {
+          "Metrica": "por_estacao/EMMN/VolumeTotal_B",
+          "ValorMetrica": 9344,
+          "S_max": 1.0,
+          "S_min": 0.0,
+          "x_Smax": 5000.0,
+          "x_Smin": 20000.0,
+          "Prioridade": 0.25,
+          "SatisfacaoLocal": 0.7103999999999999
+        }
+      }
+    }
+  ],
+  "SatisfacaoGlobalPonderada": {
+    "Cenario_1": null,
+    "Cenario_2": null,
+    "Cenario_3": 0.8684000000000001,
+    "Cenario_4": 0.8819333333333333
+  }
+}

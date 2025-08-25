@@ -1,0 +1,5 @@
+Interesse;Descricao;Prioridade;S_max;S_min;x_Smax;x_Smin;Metrica
+Tempo máximo revisita;Tempo máximo de revisita a um dado recurso do segmento usuário, medido em dias.;0.489;2;0;0,15;3;por_cenario.RevisitaMaxSemRevisita_d
+Tempo médio revisita;Tempo médio entre coletas sucessivas em todos os recursos do segmento usuário.;0.217;2;0;0,05;1;por_cenario.RevisitaMedia_d
+Cobertura percentual;Cobertura percentual & Percentual de recursos do segmento usuário que recebem pelo menos uma coleta no intervalo de simulação.;0.076;1;-1;140%;60%;por_cenario.CoberturaUsuarios_pct
+Confiabilidade;Percentual de Falhas de Recursos do Segmento Espacial em que a capacidade do sistema de manter a cobertura operacional com tempo máximo de revisita abaixo de 24.;0.217;1;0;100;0%;por_cenario.Confiabilidade_pct

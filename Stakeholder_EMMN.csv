@@ -1,0 +1,4 @@
+Interesse,Descricao,Relacao,Prioridade,S_max,S_min,x_Smax,x_Smin,Metrica
+Participacao,Participação ativa no DSSOS,EMMN,0.476,1,0,, ,constante_T
+Diversidade,Diversidade de tipos de recursos do segmento espacial atendidos pela estação,EMMN,0.274,1,0,9,3,por_estacao/EMMN/DiversidadeSatelites
+Volume,Volume total de dados roteado pela estação (quanto menor melhor),EMMN,0.250,1,0,5000,20000,por_estacao/EMMN/VolumeTotal_B
